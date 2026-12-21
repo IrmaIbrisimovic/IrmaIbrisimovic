@@ -1,180 +1,173 @@
 <!DOCTYPE html>
-<html lang="bs">
+<html lang="bs" data-title-bs="Nastava – Irma Ibrišimović" data-title-en="Teaching – Irma Ibrišimović">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nastava</title>
+    <title>Nastava – Irma Ibrišimović</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-bottom: 20px;
-        }
-        table, th, td {
-            border: 1px solid black;
-        }
-        th, td {
-            padding: 10px;
-            text-align: center;
-        }
-        th {
-            background-color: #f2f2f2;
-        }
-    </style>
+    <script src="lang.js"></script>
 </head>
 <body>
+    <a class="skip-link" href="#sadrzaj"><span data-lang="bs">Preskoči na sadržaj</span><span data-lang="en">Skip to content</span></a>
 
-    <header>
-        <div class="logo">
-            <img src="logo.png" alt="Logo" class="logo-image">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html"><img src="logo-bijeli.png" alt="Prirodno-matematički fakultet, Univerzitet u Tuzli" class="logo-image"></a>
+            <nav class="site-nav" aria-label="Glavna navigacija / Main navigation">
+                <ul>
+                    <li><a href="index.html"><span data-lang="bs">O meni</span><span data-lang="en">About</span></a></li>
+                    <li><a href="publications.html"><span data-lang="bs">Publikacije</span><span data-lang="en">Publications</span></a></li>
+                    <li><a href="nastava.html" aria-current="page"><span data-lang="bs">Nastava</span><span data-lang="en">Teaching</span></a></li>
+                    <li><a href="gostovanja.html"><span data-lang="bs">Mediji</span><span data-lang="en">Media</span></a></li>
+                    <li><a href="contact.html"><span data-lang="bs">Kontakt</span><span data-lang="en">Contact</span></a></li>
+                </ul>
+            </nav>
+            <div class="lang-switch" role="group" aria-label="Jezik / Language">
+                <button type="button" data-set="bs" aria-pressed="true" lang="bs">BOS</button>
+                <button type="button" data-set="en" aria-pressed="false" lang="en">ENG</button>
+            </div>
         </div>
-        <nav>
-            <ul>
-                <li><a href="index.html">O meni</a></li>
-                <li><a href="publications.html">Publikacije</a></li>
-                <li><a href="nastava.html">Nastava</a></li>
-                <li><a href="contact.html">Kontakt</a></li>
-            </ul>
-        </nav>
     </header>
 
-    <section id="nastava">
-        <h1>Predmeti zimski semestar ak. 2026/27.</h1>
+    <main id="sadrzaj">
+        <h1 class="page-title"><span data-lang="bs">Nastava</span><span data-lang="en">Teaching</span></h1>
+        <p class="page-lead"><span data-lang="bs">Raspored za zimski semestar akademske 2026/27. godine.</span><span data-lang="en">Schedule for the winter semester of the 2026/27 academic year.</span></p>
 
-        <h2>Prvi ciklus studija</h2>
+        <section class="card" aria-labelledby="prvi-ciklus">
+            <h2 id="prvi-ciklus"><span data-lang="bs">Prvi ciklus studija</span><span data-lang="en">Undergraduate studies</span></h2>
+            <div class="tabela-omotac">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col"><span data-lang="bs">Dan</span><span data-lang="en">Day</span></th>
+                            <th scope="col"><span data-lang="bs">Predmet</span><span data-lang="en">Course</span></th>
+                            <th scope="col"><span data-lang="bs">Termin</span><span data-lang="en">Time</span></th>
+                            <th scope="col"><span data-lang="bs">Učionica / fakultet</span><span data-lang="en">Room / faculty</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Ponedjeljak</span><span data-lang="en">Monday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Diferencijalni i integralni račun</span><span data-lang="en">Differential and Integral Calculus</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">14:00 – 16:30</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty"><span data-lang="bs">Učionica 204</span><span data-lang="en">Room 204</span>, <span data-lang="bs">Prirodno-matematički fakultet</span><span data-lang="en">Faculty of Natural Sciences and Mathematics</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Utorak</span><span data-lang="en">Tuesday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Parcijalne diferencijalne jednadžbe</span><span data-lang="en">Partial Differential Equations</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">08:00 – 09:30</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty">RC 202, <span data-lang="bs">Prirodno-matematički fakultet</span><span data-lang="en">Faculty of Natural Sciences and Mathematics</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Utorak</span><span data-lang="en">Tuesday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Matematika I</span><span data-lang="en">Mathematics I</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">11:00 – 13:00</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty">FF P008, <span data-lang="bs">Fakultet elektrotehnike</span><span data-lang="en">Faculty of Electrical Engineering</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Utorak</span><span data-lang="en">Tuesday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Matematika I</span><span data-lang="en">Mathematics I</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">13:00 – 14:30</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty">FF P008, <span data-lang="bs">Fakultet elektrotehnike</span><span data-lang="en">Faculty of Electrical Engineering</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Srijeda</span><span data-lang="en">Wednesday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Matematika I</span><span data-lang="en">Mathematics I</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">08:30 – 10:00</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty">06B, <span data-lang="bs">Kampus</span><span data-lang="en">Campus</span>, <span data-lang="bs">Mašinski fakultet</span><span data-lang="en">Faculty of Mechanical Engineering</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Matematika</span><span data-lang="en">Mathematics</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">13:00 – 15:00</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty">A3, <span data-lang="bs">Kampus</span><span data-lang="en">Campus</span>, <span data-lang="bs">Farmaceutski fakultet</span><span data-lang="en">Faculty of Pharmacy</span></td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td data-label-bs="Predmet" data-label-en="Course"><span data-lang="bs">Matematika I</span><span data-lang="en">Mathematics I</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">15:30 – 17:00</td>
+                            <td data-label-bs="Učionica / fakultet" data-label-en="Room / faculty"><span data-lang="bs">Sala 3</span><span data-lang="en">Hall 3</span>, <span data-lang="bs">Tehnološki fakultet</span><span data-lang="en">Faculty of Technology</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Dan</th>
-                    <th>Predmet</th>
-                    <th>Termin</th>
-                    <th>Učionica/Kabinet</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Ponedjeljak</td>
-                    <td>Diferencijalni i integralni račun</td>
-                    <td>14:00 - 16:30</td>
-                    <td>Učionica 204, (Prirodno-matematički fakultet)</td>
-                </tr>
-                <tr>
-                    <td>Utorak</td>
-                    <td>Parcijalne diferencijalne jednadžbe</td>
-                    <td>08:00 - 09:30</td>
-                    <td>RC 202, (Prirodno-matematički fakultet)</td>
-                </tr>
-                <tr>
-                    <td>Utorak</td>
-                    <td>Matematika I</td>
-                    <td>11:00 - 13:00</td>
-                    <td>FF P008, (Fakultet elektrotehnike)</td>
-                </tr>
-                <tr>
-                    <td>Utorak</td>
-                    <td>Matematika I</td>
-                    <td>13:00 - 14:30</td>
-                    <td>FF P008, (Fakultet elektrotehnike)</td>
-                </tr>
-                <tr>
-                    <td>Srijeda</td>
-                    <td>Matematika I</td>
-                    <td>08:30 - 10:00</td>
-                    <td>06B, Kampus (Mašinski fakultet)</td>
-                </tr>
-                <tr>
-                    <td>Četvrtak</td>
-                    <td>Matematika</td>
-                    <td>13:00 - 15:00</td>
-                    <td>A3 Kampus, (Farmaceutski fakultet)</td>
-                </tr>
-                <tr>
-                    <td>Četvrtak</td>
-                    <td>Matematika I</td>
-                    <td>15:30 - 17:00</td>
-                    <td>Sala 3, (Tehnološki fakultet)</td>
-                </tr>
-            </tbody>
-        </table>
+        <section class="card" aria-labelledby="drugi-ciklus">
+            <h2 id="drugi-ciklus"><span data-lang="bs">Drugi ciklus studija – Matematika za ekonomiste</span><span data-lang="en">Master studies – Mathematics for Economists</span></h2>
+            <p class="napomena"><strong><span data-lang="bs">Učionica:</span><span data-lang="en">Room:</span></strong> RC 202, <span data-lang="bs">Prirodno-matematički fakultet</span><span data-lang="en">Faculty of Natural Sciences and Mathematics</span></p>
+            <div class="tabela-omotac">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col"><span data-lang="bs">Datum</span><span data-lang="en">Date</span></th>
+                            <th scope="col"><span data-lang="bs">Dan</span><span data-lang="en">Day</span></th>
+                            <th scope="col"><span data-lang="bs">Termin</span><span data-lang="en">Time</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">09.11.2026.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Ponedjeljak</span><span data-lang="en">Monday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">16:30 – 20:45</td>
+                        </tr>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">26.11.2026.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">17:00 – 21:00</td>
+                        </tr>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">10.12.2026.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">17:00 – 21:00</td>
+                        </tr>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">17.12.2026.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">17:00 – 21:00</td>
+                        </tr>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">06.01.2027.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Srijeda</span><span data-lang="en">Wednesday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">17:00 – 21:00</td>
+                        </tr>
+                        <tr>
+                            <td class="vrijeme" data-label-bs="Datum" data-label-en="Date">28.01.2027.</td>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Četvrtak</span><span data-lang="en">Thursday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">17:00 – 21:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-        <h2>Drugi ciklus studija – Matematika za ekonomiste</h2>
-        <p><strong>Učionica:</strong> RC 202, (Prirodno-matematički fakultet)</p>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>Datum</th>
-                    <th>Dan</th>
-                    <th>Termin</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>09.11.2026.</td>
-                    <td>Ponedjeljak</td>
-                    <td>16:30 - 20:45</td>
-                </tr>
-                <tr>
-                    <td>26.11.2026.</td>
-                    <td>Četvrtak</td>
-                    <td>17:00 - 21:00</td>
-                </tr>
-                <tr>
-                    <td>10.12.2026.</td>
-                    <td>Četvrtak</td>
-                    <td>17:00 - 21:00</td>
-                </tr>
-                <tr>
-                    <td>17.12.2026.</td>
-                    <td>Četvrtak</td>
-                    <td>17:00 - 21:00</td>
-                </tr>
-                <tr>
-                    <td>06.01.2027.</td>
-                    <td>Srijeda</td>
-                    <td>17:00 - 21:00</td>
-                </tr>
-                <tr>
-                    <td>28.01.2027.</td>
-                    <td>Četvrtak</td>
-                    <td>17:00 - 21:00</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <h2>Termini konsultacija (Kabinet 2, Prirodno-matematički fakultet)</h2>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>Dan</th>
-                    <th>Termin</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Ponedjeljak</td>
-                    <td>12:00 - 14:00</td>
-                </tr>
-                <tr>
-                    <td>Srijeda</td>
-                    <td>11:00 - 14:00</td>
-                </tr>
-            </tbody>
-        </table>
-
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Irma Ibrišimović. Sva prava zadržana.</p>
+        <section class="card" aria-labelledby="konsultacije">
+            <h2 id="konsultacije"><span data-lang="bs">Konsultacije</span><span data-lang="en">Office hours</span></h2>
+            <p class="napomena"><strong><span data-lang="bs">Kabinet 2</span><span data-lang="en">Office 2</span></strong>, <span data-lang="bs">Prirodno-matematički fakultet</span><span data-lang="en">Faculty of Natural Sciences and Mathematics</span></p>
+            <div class="tabela-omotac">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col"><span data-lang="bs">Dan</span><span data-lang="en">Day</span></th>
+                            <th scope="col"><span data-lang="bs">Termin</span><span data-lang="en">Time</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Ponedjeljak</span><span data-lang="en">Monday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">12:00 – 14:00</td>
+                        </tr>
+                        <tr>
+                            <td data-label-bs="Dan" data-label-en="Day"><span data-lang="bs">Srijeda</span><span data-lang="en">Wednesday</span></td>
+                            <td class="vrijeme" data-label-bs="Termin" data-label-en="Time">11:00 – 14:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Irma Ibrišimović. <span data-lang="bs">Sva prava zadržana.</span><span data-lang="en">All rights reserved.</span></p>
     </footer>
-
 </body>
 </html>
-
-
-
-
-
